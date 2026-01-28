@@ -81,6 +81,9 @@ public class MovieEntity {
 		return scores;
 	}
 
+	public void addScores(ScoreEntity score){
+		this.scores.add(score);
+	}
 	@Override
 	public int hashCode() {
 		return Objects.hash(id);
